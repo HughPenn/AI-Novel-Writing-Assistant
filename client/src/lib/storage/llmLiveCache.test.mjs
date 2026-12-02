@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 
 import { llmLiveCacheKey, loadLlmLiveCache, selectRecentLlmLiveSessions } from "./llmLiveCache.ts";
 
-test("AI 实况本地缓存按作用域隔离并只保留最近 30 次调用", () => {
-  const sessions = Array.from({ length: 32 }, (_, index) => ({
+test("AI 实况本地缓存按作用域隔离并只保留最近 300 次调用", () => {
+  const sessions = Array.from({ length: 302 }, (_, index) => ({
     context: { interactionId: `session-${index}` },
     phase: "completed",
     updatedAt: new Date(index * 1_000).toISOString(),

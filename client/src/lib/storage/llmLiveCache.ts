@@ -1,7 +1,7 @@
 import { del, get, set } from "idb-keyval";
 import type { LlmLiveSessionSnapshot } from "@ai-novel/shared/types/llmLive";
 
-const MAX_CACHED_SESSIONS = 30;
+const MAX_CACHED_SESSIONS = 300;
 
 function hasIndexedDb(): boolean {
   return typeof globalThis.indexedDB !== "undefined";
